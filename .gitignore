@@ -1,0 +1,17 @@
+# File rahasia/lokal
+.env
+.env.*
+!.env.example
+config.local.php
+
+# File editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dependency, cache, dan log
+/vendor/
+/node_modules/
+*.log
+/cache/
